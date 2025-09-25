@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstraAlive 2025 - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Define your color palette based on the 60-30-10 rule */
+        /* 60% background/primary: #2c3e50 */
+        /* 30% secondary/accent: #3498db */
+        /* 10% highlight/call-to-action: #e74c3c */
+        :root {
+            --primary-bg: #1a202c; /* A deep, dark gray for the main background (60%) */
+            --primary-text: #e2e8f0; /* Off-white for readability */
+            --secondary-bg: #3498db; /* A vibrant blue for accents (30%) */
+            --tertiary-highlight: #e74c3c; /* A striking red for highlights and CTAs (10%) */
+            --secondary-text: #94a3b8; /* A lighter gray for subtext */
+        }
+        body {
+            background-color: var(--primary-bg);
+            color: var(--primary-text);
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for better aesthetics */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #2d3748;
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: var(--secondary-bg);
+            border-radius: 4px;
+        }
+
+        /* Dropdown transition */
+        .dropdown-menu {
+            transition: max-height 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+        .dropdown-open {
+            max-height: 200px; /* Adjust as needed for the menu content */
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="antialiased">
+
+    <header class="bg-gray-800 bg-opacity-70 backdrop-blur-md shadow-lg fixed w-full z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 flex items-center justify-center bg-blue-500 rounded-full text-white font-bold text-lg">AA</div>
+                <span class="text-xl font-bold text-white">AstraAlive</span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#about" class="text-gray-300 hover:text-blue-400 transition-colors">About</a>
+                <div class="relative group">
+                    <button class="text-gray-300 hover:text-blue-400 focus:outline-none transition-colors">
+                        Wireframes ▾
+                    </button>
+                    <div class="absolute left-1/2 transform -translate-x-1/2 mt-2 w-48 bg-gray-700 rounded-md shadow-lg py-1 opacity-0 group-hover:opacity-100 group-hover:visible transition-all duration-300 ease-in-out invisible origin-top scale-y-0 group-hover:scale-y-100">
+                        <a href="css/index.html" class="block px-4 py-2 text-sm text-gray-200 hover:bg-gray-600">CSS</a>
+                        <a href="tailwind/tailwind.html" class="block px-4 py-2 text-sm text-gray-200 hover:bg-gray-600">Tailwind</a>
+                        <a href="#project-3" class="block px-4 py-2 text-sm text-gray-200 hover:bg-gray-600">E-commerce Flow</a>
+                    </div>
+                </div>
+                <a href="#contact" class="text-gray-300 hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 bg-opacity-90 py-4">
+            <a href="#about" class="block px-6 py-2 text-gray-300 hover:bg-gray-700">About</a>
+            <div class="w-full">
+                <button id="mobile-dropdown-btn" class="w-full text-left px-6 py-2 text-gray-300 hover:bg-gray-700 focus:outline-none">
+                    Wireframes ▾
+                </button>
+                <div id="mobile-dropdown-menu" class="dropdown-menu">
+                    <a href="#project-1" class="block px-10 py-2 text-sm text-gray-200 hover:bg-gray-600">Web Dashboard</a>
+                    <a href="#project-2" class="block px-10 py-2 text-sm text-gray-200 hover:bg-gray-600">Mobile App UI</a>
+                    <a href="#project-3" class="block px-10 py-2 text-sm text-gray-200 hover:bg-gray-600">E-commerce Flow</a>
+                </div>
+            </div>
+            <a href="#contact" class="block px-6 py-2 text-gray-300 hover:bg-gray-700">Contact</a>
+        </div>
+    </header>
+
+    <section id="hero" class="relative min-h-screen flex items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1549692520-acc66699042b');">
+        <div class="absolute inset-0 bg-primary-bg opacity-70"></div>
+        <div class="relative z-10 p-8 md:p-12 max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-4 animate-fade-in-up">
+                AstraAlive
+            </h1>
+            <p class="text-xl md:text-2xl text-secondary-text mb-8 animate-fade-in-up delay-200">
+                A Web Developer specializing in clean, functional design. This is my 2025 portfolio.
+            </p>
+            <a href="#about" class="inline-block bg-tertiary-highlight text-white font-bold py-3 px-8 rounded-full shadow-lg hover:scale-105 transition-transform duration-300 animate-fade-in-up delay-400">
+                Explore My Work
+            </a>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4 text-secondary-bg">About Me</h2>
+            <p class="text-lg max-w-2xl mx-auto text-secondary-text">
+                I'm a passionate web developer with a keen eye for detail and a love for creating beautiful,
+                user-centric experiences. My process often begins with wireframing, meticulously planning
+                every layout and interaction to ensure a seamless final product.
+            </p>
+        </div>
+    </section>
+
+    <section id="wireframes" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-secondary-bg">Web Wireframes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div id="project-1" class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://via.placeholder.com/600x400/2c3e50/ecf0f1?text=Web+Dashboard+Wireframe" alt="Web Dashboard Wireframe" class="w-full h-auto">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Web Dashboard</h3>
+                        <p class="text-sm text-secondary-text">
+                            A clean and intuitive dashboard wireframe designed for data visualization and management.
+                        </p>
+                    </div>
+                </div>
+                <div id="project-2" class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://via.placeholder.com/600x400/2c3e50/ecf0f1?text=Mobile+App+UI+Wireframe" alt="Mobile App UI Wireframe" class="w-full h-auto">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-white">Mobile App UI</h3>
+                        <p class="text-sm text-secondary-text">
+                            A multi-screen mobile application UI, focusing on user flow and accessibility.
+                        </p>
+                    </div>
+                </div>
+                <div id="project-3" class="bg-gray-700 rounded-lg shadow-xl overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                    <img src="https://via.placeholder.com/600x400/2c3e50/ecf0f1?text=E-commerce+Flow+Wireframe" alt="E-commerce Flow Wireframe" class="w-full h-auto">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-white">E-commerce Flow</h3>
+                        <p class="text-sm text-secondary-text">
+                            A detailed wireframe for a responsive e-commerce checkout and product page.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4 text-secondary-bg">Get In Touch</h2>
+            <p class="text-lg max-w-2xl mx-auto text-secondary-text mb-8">
+                Have a project in mind or just want to say hi? Feel free to reach out!
+            </p>
+            <a href="mailto:your.email@example.com" class="inline-block bg-tertiary-highlight text-white font-bold py-3 px-8 rounded-full shadow-lg hover:scale-105 transition-transform duration-300">
+                Email Me
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-800 text-center py-6">
+        <p class="text-gray-500 text-sm">&copy; 2025 AstraAlive. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileDropdownBtn = document.getElementById('mobile-dropdown-btn');
+        const mobileDropdownMenu = document.getElementById('mobile-dropdown-menu');
+
+        // Toggle mobile menu visibility
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Toggle mobile dropdown visibility
+        mobileDropdownBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            mobileDropdownMenu.classList.toggle('dropdown-open');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileDropdownMenu.classList.remove('dropdown-open');
+            });
+        });
+    </script>
+
+</body>
+</html>

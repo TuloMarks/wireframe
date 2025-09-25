@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2025 E-commerce Wireframe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom styles for the wireframe */
+    .section-label {
+      font-weight: bold;
+      text-align: center;
+      color: #374151; /* A dark gray */
+    }
+  </style>
+</head>
+<body class="bg-gray-100 p-8 font-sans">
+
+  <div class="header bg-gray-300 h-20 flex justify-between items-center px-6 mb-8 rounded-lg">
+    <div class="w-32 h-10 bg-gray-400 flex items-center justify-center rounded-md">
+      <span class="section-label">Logo</span>
+    </div>
+    <div class="flex-grow flex items-center justify-center">
+      <div class="w-96 h-10 bg-gray-400 flex items-center justify-around rounded-md">
+        <span class="section-label">Navigation</span>
+      </div>
+    </div>
+    <div class="w-20 h-10 bg-gray-400 flex items-center justify-center rounded-md">
+      <span class="section-label">Cart</span>
+    </div>
+  </div>
+  
+  <div class="main-content flex flex-col lg:flex-row gap-8 mb-8">
+    
+    <div class="sidebar bg-gray-300 w-full lg:w-64 p-6 rounded-lg">
+      <div class="h-48 bg-gray-400 mb-6 flex items-center justify-center rounded-md">
+        <span class="section-label">Filters</span>
+      </div>
+      <div class="h-32 bg-gray-400 flex items-center justify-center rounded-md">
+        <span class="section-label">Ad Block</span>
+      </div>
+    </div>
+    
+    <div class="product-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 flex-grow">
+      <script>
+        const productData = [
+          { title: "Product 1", price: "$19.99" },
+          { title: "Product 2", price: "$24.99" },
+          { title: "Product 3", price: "$35.00" },
+          { title: "Product 4", price: "$42.50" },
+          { title: "Product 5", price: "$59.99" },
+          { title: "Product 6", price: "$65.00" },
+          { title: "Product 7", price: "$75.00" },
+          { title: "Product 8", price: "$89.99" }
+        ];
+
+        productData.forEach(product => {
+          document.write(`
+            <div class="product-card bg-gray-300 p-4 rounded-lg shadow-md transition-transform transform hover:scale-105 hover:shadow-lg cursor-pointer">
+              <div class="h-48 w-full bg-gray-400 mb-4 flex items-center justify-center rounded-md">
+                <span class="section-label">Image</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <div class="h-6 bg-gray-400 rounded-md">
+                  <span class="section-label text-sm">${product.title}</span>
+                </div>
+                <div class="h-6 bg-gray-400 rounded-md">
+                  <span class="section-label text-xs">${product.price}</span>
+                </div>
+              </div>
+            </div>
+          `);
+        });
+      </script>
+    </div>
+    
+  </div>
+  
+  <div class="footer bg-gray-300 h-40 flex items-center justify-center rounded-lg">
+    <div class="h-full w-full bg-gray-400 flex items-center justify-center rounded-md">
+      <span class="section-label">Footer</span>
+    </div>
+  </div>
+
+</body>
+</html>
